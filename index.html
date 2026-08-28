@@ -40,7 +40,47 @@
     #language-map .assessment p + p { margin-top: 10px; }
     #language-map .assessment .source { margin-top: 13px; color: #68736b; font-size: 12px; }
     #language-map .assessment a { color: #2e7650; font-weight: 700; }
-    @media (max-width: 620px) { #language-map { padding: 22px 14px 34px; } #language-map .summary { gap: 7px; } #language-map .metric { min-height: 82px; padding: 12px 11px; } #language-map .metric b { font-size: 23px; } #language-map .metric span { font-size: 11px; } #language-map .categories, #language-map .assessment-grid { grid-template-columns: 1fr; } #language-map .assessment article:first-child { grid-column: auto; } #language-map .bar { grid-template-columns: 95px 1fr 24px; gap: 8px; } #language-map .bar-label { font-size: 13px; } }
+    @media (max-width: 620px) {
+      #language-map { padding: 24px 18px 42px; line-height: 1.55; -webkit-text-size-adjust: 100%; }
+      #language-map .eyebrow { margin-bottom: 9px; font-size: 14px; }
+      #language-map h1 { font-size: clamp(30px, 9vw, 38px); line-height: 1.18; }
+      #language-map .intro { margin: 12px 0 26px; font-size: 17px; line-height: 1.55; }
+      #language-map .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 30px; }
+      #language-map .metric { min-height: 108px; padding: 16px; border-radius: 17px; }
+      #language-map .metric:last-child { grid-column: 1 / -1; min-height: 94px; }
+      #language-map .metric b { font-size: 31px; }
+      #language-map .metric span { margin-top: 5px; font-size: 14px; line-height: 1.35; }
+      #language-map h2 { font-size: 23px; line-height: 1.3; }
+      #language-map .chart-heading { align-items: flex-end; margin-bottom: 15px; }
+      #language-map .hint { font-size: 14px; }
+      #language-map .bars { gap: 10px; margin-bottom: 34px; }
+      #language-map .bar { grid-template-columns: 124px 1fr 30px; min-height: 48px; gap: 10px; padding: 5px 0; }
+      #language-map .bar-label { font-size: 16px; line-height: 1.25; }
+      #language-map .track { height: 22px; }
+      #language-map .count { font-size: 16px; }
+      #language-map .categories, #language-map .assessment-grid { grid-template-columns: 1fr; gap: 14px; }
+      #language-map .category { padding: 19px 18px; border-top-width: 6px; border-radius: 17px; }
+      #language-map .category-head { margin-bottom: 14px; }
+      #language-map .category h3 { font-size: 19px; }
+      #language-map .category-head span { font-size: 15px; }
+      #language-map .words { gap: 8px; }
+      #language-map .word { padding: 7px 10px; border-radius: 8px; font-size: 16px; line-height: 1.35; }
+      #language-map .word em { margin-left: 4px; font-size: 13px; }
+      #language-map .note { margin-top: 28px; padding: 15px 16px; font-size: 15px; line-height: 1.65; }
+      #language-map .assessment { margin-top: 34px; padding-top: 28px; }
+      #language-map .assessment > p { margin: 9px 0 19px; font-size: 15px; line-height: 1.6; }
+      #language-map .assessment article { padding: 20px 18px; border-radius: 17px; }
+      #language-map .assessment article:first-child { grid-column: auto; }
+      #language-map .assessment h3 { margin-bottom: 10px; font-size: 19px; }
+      #language-map .assessment p { font-size: 16px; line-height: 1.75; }
+      #language-map .assessment .source { font-size: 13px; }
+    }
+    @media (max-width: 380px) {
+      #language-map { padding-inline: 15px; }
+      #language-map .bar { grid-template-columns: 112px 1fr 28px; gap: 8px; }
+      #language-map .bar-label { font-size: 15px; }
+      #language-map .word { font-size: 15px; }
+    }
   </style>
 
   <p class="eyebrow">정원이의 말 지도 · 2026.08.28</p>
